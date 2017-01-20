@@ -1,3 +1,3 @@
 centOSインストール
 
-![Link Text](https://github.com/mrjmbs9/setting/wiki/images/lvm.gif "Title")
+![lvm](https://cloud.githubusercontent.com/assets/25241597/22142627/54199316-df3a-11e6-987f-3a2c54843d0e.gif)
